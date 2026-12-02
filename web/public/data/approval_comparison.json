@@ -6,22 +6,6 @@
       "available": true,
       "series": [
         {
-          "as_of": "2026-04-04",
-          "approve": 40.6,
-          "disapprove": 56.2,
-          "net": -15.6,
-          "lo": 40.2,
-          "hi": 41.1
-        },
-        {
-          "as_of": "2026-04-05",
-          "approve": 40.6,
-          "disapprove": 56.2,
-          "net": -15.6,
-          "lo": 40.2,
-          "hi": 41.1
-        },
-        {
           "as_of": "2026-04-06",
           "approve": 40.6,
           "disapprove": 56.2,
@@ -1932,6 +1916,22 @@
           "net": -26.0,
           "lo": 34.8,
           "hi": 36.4
+        },
+        {
+          "as_of": "2026-12-01",
+          "approve": 35.6,
+          "disapprove": 61.6,
+          "net": -26.0,
+          "lo": 34.8,
+          "hi": 36.4
+        },
+        {
+          "as_of": "2026-12-02",
+          "approve": 35.6,
+          "disapprove": 61.6,
+          "net": -26.0,
+          "lo": 34.8,
+          "hi": 36.4
         }
       ]
     },
@@ -1940,20 +1940,6 @@
       "description": "Unweighted 14-day trailing mean of VoteHub approval polls.",
       "available": true,
       "series": [
-        {
-          "as_of": "2026-04-04",
-          "approve": 40.33,
-          "disapprove": 56.73,
-          "net": -16.4,
-          "num_polls": 15
-        },
-        {
-          "as_of": "2026-04-05",
-          "approve": 40.93,
-          "disapprove": 56.33,
-          "net": -15.4,
-          "num_polls": 15
-        },
         {
           "as_of": "2026-04-06",
           "approve": 40.4,
@@ -3115,6 +3101,20 @@
           "disapprove": 62.3,
           "net": -26.9,
           "num_polls": 10
+        },
+        {
+          "as_of": "2026-12-01",
+          "approve": 35.4,
+          "disapprove": 62.3,
+          "net": -26.9,
+          "num_polls": 10
+        },
+        {
+          "as_of": "2026-12-02",
+          "approve": 36.0,
+          "disapprove": 61.44,
+          "net": -25.44,
+          "num_polls": 9
         }
       ]
     },
