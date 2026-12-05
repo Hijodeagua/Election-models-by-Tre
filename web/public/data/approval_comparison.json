@@ -6,14 +6,6 @@
       "available": true,
       "series": [
         {
-          "as_of": "2026-04-08",
-          "approve": 40.6,
-          "disapprove": 56.1,
-          "net": -15.5,
-          "lo": 40.2,
-          "hi": 41.1
-        },
-        {
           "as_of": "2026-04-09",
           "approve": 40.8,
           "disapprove": 55.9,
@@ -1911,27 +1903,35 @@
         },
         {
           "as_of": "2026-12-02",
-          "approve": 36.4,
-          "disapprove": 60.7,
-          "net": -24.3,
+          "approve": 36.2,
+          "disapprove": 61.1,
+          "net": -24.9,
           "lo": 35.5,
-          "hi": 37.3
+          "hi": 36.8
         },
         {
           "as_of": "2026-12-03",
-          "approve": 36.4,
-          "disapprove": 60.7,
-          "net": -24.3,
+          "approve": 36.2,
+          "disapprove": 61.1,
+          "net": -24.9,
           "lo": 35.5,
-          "hi": 37.3
+          "hi": 36.8
         },
         {
           "as_of": "2026-12-04",
-          "approve": 36.4,
-          "disapprove": 60.7,
-          "net": -24.3,
+          "approve": 36.2,
+          "disapprove": 61.1,
+          "net": -24.9,
           "lo": 35.5,
-          "hi": 37.3
+          "hi": 36.8
+        },
+        {
+          "as_of": "2026-12-05",
+          "approve": 36.2,
+          "disapprove": 61.1,
+          "net": -24.9,
+          "lo": 35.5,
+          "hi": 36.8
         }
       ]
     },
@@ -1940,13 +1940,6 @@
       "description": "Unweighted 14-day trailing mean of VoteHub approval polls.",
       "available": true,
       "series": [
-        {
-          "as_of": "2026-04-08",
-          "approve": 40.07,
-          "disapprove": 56.67,
-          "net": -16.6,
-          "num_polls": 15
-        },
         {
           "as_of": "2026-04-09",
           "approve": 40.07,
@@ -3097,24 +3090,31 @@
         },
         {
           "as_of": "2026-12-02",
-          "approve": 38.0,
-          "disapprove": 59.5,
-          "net": -21.5,
-          "num_polls": 6
+          "approve": 36.85,
+          "disapprove": 60.69,
+          "net": -23.85,
+          "num_polls": 13
         },
         {
           "as_of": "2026-12-03",
-          "approve": 38.0,
-          "disapprove": 59.5,
-          "net": -21.5,
-          "num_polls": 6
+          "approve": 36.85,
+          "disapprove": 60.69,
+          "net": -23.85,
+          "num_polls": 13
         },
         {
           "as_of": "2026-12-04",
-          "approve": 38.0,
-          "disapprove": 59.5,
-          "net": -21.5,
-          "num_polls": 6
+          "approve": 36.85,
+          "disapprove": 60.69,
+          "net": -23.85,
+          "num_polls": 13
+        },
+        {
+          "as_of": "2026-12-05",
+          "approve": 36.3,
+          "disapprove": 61.3,
+          "net": -25.0,
+          "num_polls": 10
         }
       ]
     },
