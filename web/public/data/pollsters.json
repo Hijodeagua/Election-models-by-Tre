@@ -10842,7 +10842,7 @@
     {
       "state": "South Dakota",
       "abbr": "SD",
-      "num_polls": 16,
+      "num_polls": 15,
       "polls": [
         {
           "pollster": "Concord Public Opinion Partners",
@@ -10890,22 +10890,6 @@
           "dem_pct": 37.0,
           "rep_pct": 59.0,
           "margin": -22.0,
-          "partisan": false
-        },
-        {
-          "pollster": "Public Opinon Strategies (R)",
-          "rated": false,
-          "grade": null,
-          "quality": null,
-          "start_date": "2026-10-12",
-          "end_date": "2026-10-16",
-          "sample_size": 500,
-          "population": "lv",
-          "dem_candidate": "Brian Bengs",
-          "rep_candidate": "Mike Rounds",
-          "dem_pct": 37.0,
-          "rep_pct": 54.0,
-          "margin": -17.0,
           "partisan": false
         },
         {
