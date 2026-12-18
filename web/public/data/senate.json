@@ -2,7 +2,7 @@
   "races": [
     {
       "state": "Alabama",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Barry Moore": 51.0,
         "Everett Wess": 36.9
@@ -34,7 +34,7 @@
       "market_odds": {
         "polymarket": {
           "Democrat": 0.175,
-          "Republican": 0.825
+          "Republican": 0.82
         }
       },
       "market_urls": {
@@ -172,7 +172,7 @@
     },
     {
       "state": "Alaska",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Mary Peltola": 49.2,
         "Dan Sullivan": 47.5
@@ -342,7 +342,7 @@
     },
     {
       "state": "Arkansas",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Tom Cotton": 52.5,
         "Hallie Shoffner": 39.6
@@ -373,23 +373,23 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.21,
-          "Republican": 0.8
+          "Democrat": 0.205,
+          "Republican": 0.805
         }
       },
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-arkansas-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.0601,
-        "median_margin": -8.61,
-        "margin_p10": -15.29,
-        "margin_p90": -1.8,
+        "dem_win_prob": 0.059,
+        "median_margin": -8.68,
+        "margin_p10": -15.37,
+        "margin_p90": -1.88,
         "num_simulations": 50000,
         "margin_hist": [
           {
             "mid": -29.0,
-            "pct": 0.00454
+            "pct": 0.00458
           },
           {
             "mid": -27.0,
@@ -397,79 +397,79 @@
           },
           {
             "mid": -25.0,
-            "pct": 0.00392
+            "pct": 0.00418
           },
           {
             "mid": -23.0,
-            "pct": 0.0058
+            "pct": 0.00602
           },
           {
             "mid": -21.0,
-            "pct": 0.0112
+            "pct": 0.01114
           },
           {
             "mid": -19.0,
-            "pct": 0.0199
+            "pct": 0.0204
           },
           {
             "mid": -17.0,
-            "pct": 0.03384
+            "pct": 0.0345
           },
           {
             "mid": -15.0,
-            "pct": 0.06486
+            "pct": 0.06634
           },
           {
             "mid": -13.0,
-            "pct": 0.10034
+            "pct": 0.10212
           },
           {
             "mid": -11.0,
-            "pct": 0.1388
+            "pct": 0.13936
           },
           {
             "mid": -9.0,
-            "pct": 0.16394
+            "pct": 0.16516
           },
           {
             "mid": -7.0,
-            "pct": 0.15202
+            "pct": 0.15036
           },
           {
             "mid": -5.0,
-            "pct": 0.11688
+            "pct": 0.11554
           },
           {
             "mid": -3.0,
-            "pct": 0.07646
+            "pct": 0.07482
           },
           {
             "mid": -1.0,
-            "pct": 0.04506
+            "pct": 0.04414
           },
           {
             "mid": 1.0,
-            "pct": 0.02564
+            "pct": 0.02528
           },
           {
             "mid": 3.0,
-            "pct": 0.01386
+            "pct": 0.0136
           },
           {
             "mid": 5.0,
-            "pct": 0.00838
+            "pct": 0.00824
           },
           {
             "mid": 7.0,
-            "pct": 0.00462
+            "pct": 0.00448
           },
           {
             "mid": 9.0,
-            "pct": 0.00322
+            "pct": 0.00316
           },
           {
             "mid": 11.0,
-            "pct": 0.00154
+            "pct": 0.00146
           },
           {
             "mid": 13.0,
@@ -477,19 +477,19 @@
           },
           {
             "mid": 15.0,
-            "pct": 0.00068
+            "pct": 0.00064
           },
           {
             "mid": 17.0,
-            "pct": 0.00034
+            "pct": 0.00032
           },
           {
             "mid": 19.0,
-            "pct": 0.0002
+            "pct": 0.00026
           },
           {
             "mid": 21.0,
-            "pct": 0.00034
+            "pct": 0.00028
           },
           {
             "mid": 23.0,
@@ -501,18 +501,18 @@
           },
           {
             "mid": 27.0,
-            "pct": 8e-05
+            "pct": 0.0001
           },
           {
             "mid": 29.0,
-            "pct": 0.0001
+            "pct": 8e-05
           }
         ]
       }
     },
     {
       "state": "Colorado",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "John Hickenlooper": 57.3,
         "Mark Baisley": 36.9
@@ -535,7 +535,7 @@
       "market_odds": {
         "polymarket": {
           "Democrat": 0.85,
-          "Republican": 0.15
+          "Republican": 0.145
         }
       },
       "market_urls": {
@@ -673,7 +673,7 @@
     },
     {
       "state": "Florida",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Ashley Moody": 48.9,
         "Angie Nixon": 43.0
@@ -843,7 +843,7 @@
     },
     {
       "state": "Georgia",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Jon Ossoff": 52.1,
         "Mike Collins": 43.6
@@ -1006,7 +1006,7 @@
     },
     {
       "state": "Idaho",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Jim Risch": 49.8,
         "Todd Achilles": 35.4
@@ -1038,106 +1038,106 @@
       "market_odds": {
         "polymarket": {
           "Democrat": 0.155,
-          "Republican": 0.835
+          "Republican": 0.83
         }
       },
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-idaho-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.0213,
-        "median_margin": -12.37,
-        "margin_p10": -19.03,
-        "margin_p90": -5.67,
+        "dem_win_prob": 0.0218,
+        "median_margin": -12.26,
+        "margin_p10": -18.92,
+        "margin_p90": -5.56,
         "num_simulations": 50000,
         "margin_hist": [
           {
             "mid": -29.0,
-            "pct": 0.00942
+            "pct": 0.00918
           },
           {
             "mid": -27.0,
-            "pct": 0.0062
+            "pct": 0.00598
           },
           {
             "mid": -25.0,
-            "pct": 0.01108
+            "pct": 0.01086
           },
           {
             "mid": -23.0,
-            "pct": 0.01832
+            "pct": 0.0175
           },
           {
             "mid": -21.0,
-            "pct": 0.03296
+            "pct": 0.03204
           },
           {
             "mid": -19.0,
-            "pct": 0.05666
+            "pct": 0.05458
           },
           {
             "mid": -17.0,
-            "pct": 0.09636
+            "pct": 0.09448
           },
           {
             "mid": -15.0,
-            "pct": 0.13594
+            "pct": 0.134
           },
           {
             "mid": -13.0,
-            "pct": 0.16342
+            "pct": 0.16264
           },
           {
             "mid": -11.0,
-            "pct": 0.15668
+            "pct": 0.15736
           },
           {
             "mid": -9.0,
-            "pct": 0.12346
+            "pct": 0.12556
           },
           {
             "mid": -7.0,
-            "pct": 0.07962
+            "pct": 0.0825
           },
           {
             "mid": -5.0,
-            "pct": 0.04612
+            "pct": 0.04772
           },
           {
             "mid": -3.0,
-            "pct": 0.02704
+            "pct": 0.0276
           },
           {
             "mid": -1.0,
-            "pct": 0.0154
+            "pct": 0.01618
           },
           {
             "mid": 1.0,
-            "pct": 0.00822
+            "pct": 0.0084
           },
           {
             "mid": 3.0,
-            "pct": 0.00534
+            "pct": 0.0054
           },
           {
             "mid": 5.0,
-            "pct": 0.0026
+            "pct": 0.00276
           },
           {
             "mid": 7.0,
-            "pct": 0.00178
+            "pct": 0.0018
           },
           {
             "mid": 9.0,
-            "pct": 0.00104
+            "pct": 0.00108
           },
           {
             "mid": 11.0,
-            "pct": 0.0008
+            "pct": 0.00082
           },
           {
             "mid": 13.0,
-            "pct": 0.00036
+            "pct": 0.00038
           },
           {
             "mid": 15.0,
@@ -1149,15 +1149,15 @@
           },
           {
             "mid": 19.0,
-            "pct": 0.00022
+            "pct": 0.00018
           },
           {
             "mid": 21.0,
-            "pct": 0.00012
+            "pct": 0.00014
           },
           {
             "mid": 23.0,
-            "pct": 0.00014
+            "pct": 0.00016
           },
           {
             "mid": 25.0,
@@ -1165,18 +1165,18 @@
           },
           {
             "mid": 27.0,
-            "pct": 8e-05
+            "pct": 6e-05
           },
           {
             "mid": 29.0,
-            "pct": 0.00014
+            "pct": 0.00016
           }
         ]
       }
     },
     {
       "state": "Illinois",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Juliana Stratton": 54.3,
         "Don Tracy": 41.8
@@ -1337,7 +1337,7 @@
     },
     {
       "state": "Iowa",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Josh Turek": 47.1,
         "Ashley Hinson": 46.8
@@ -1507,7 +1507,7 @@
     },
     {
       "state": "Kansas",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Adam Hamilton": 49.5,
         "Roger Marshall": 45.8
@@ -1538,7 +1538,7 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.34,
+          "Democrat": 0.335,
           "Republican": 0.645
         }
       },
@@ -1546,10 +1546,10 @@
         "polymarket": "https://polymarket.com/event/2028-kansas-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.5559,
-        "median_margin": 0.69,
-        "margin_p10": -6.08,
-        "margin_p90": 7.43,
+        "dem_win_prob": 0.5545,
+        "median_margin": 0.68,
+        "margin_p10": -6.09,
+        "margin_p90": 7.41,
         "num_simulations": 50000,
         "margin_hist": [
           {
@@ -1570,7 +1570,7 @@
           },
           {
             "mid": -21.0,
-            "pct": 0.0009
+            "pct": 0.00092
           },
           {
             "mid": -19.0,
@@ -1578,91 +1578,91 @@
           },
           {
             "mid": -17.0,
-            "pct": 0.00246
+            "pct": 0.00244
           },
           {
             "mid": -15.0,
-            "pct": 0.00414
+            "pct": 0.00418
           },
           {
             "mid": -13.0,
-            "pct": 0.00748
+            "pct": 0.00756
           },
           {
             "mid": -11.0,
-            "pct": 0.01358
+            "pct": 0.01362
           },
           {
             "mid": -9.0,
-            "pct": 0.02558
+            "pct": 0.02564
           },
           {
             "mid": -7.0,
-            "pct": 0.04424
+            "pct": 0.0445
           },
           {
             "mid": -5.0,
-            "pct": 0.0736
+            "pct": 0.07386
           },
           {
             "mid": -3.0,
-            "pct": 0.11578
+            "pct": 0.11606
           },
           {
             "mid": -1.0,
-            "pct": 0.1524
+            "pct": 0.15278
           },
           {
             "mid": 1.0,
-            "pct": 0.16464
+            "pct": 0.16436
           },
           {
             "mid": 3.0,
-            "pct": 0.14094
+            "pct": 0.14062
           },
           {
             "mid": 5.0,
-            "pct": 0.1019
+            "pct": 0.10188
           },
           {
             "mid": 7.0,
-            "pct": 0.06262
+            "pct": 0.0622
           },
           {
             "mid": 9.0,
-            "pct": 0.0362
+            "pct": 0.03598
           },
           {
             "mid": 11.0,
-            "pct": 0.02036
+            "pct": 0.02034
           },
           {
             "mid": 13.0,
-            "pct": 0.01216
+            "pct": 0.01212
           },
           {
             "mid": 15.0,
-            "pct": 0.00674
+            "pct": 0.0067
           },
           {
             "mid": 17.0,
-            "pct": 0.00386
+            "pct": 0.00384
           },
           {
             "mid": 19.0,
-            "pct": 0.00232
+            "pct": 0.00234
           },
           {
             "mid": 21.0,
-            "pct": 0.00122
+            "pct": 0.00118
           },
           {
             "mid": 23.0,
-            "pct": 0.00088
+            "pct": 0.0009
           },
           {
             "mid": 25.0,
-            "pct": 0.00062
+            "pct": 0.0006
           },
           {
             "mid": 27.0,
@@ -1677,7 +1677,7 @@
     },
     {
       "state": "Kentucky",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Andy Barr": 49.0,
         "Charles Booker": 40.0
@@ -1699,8 +1699,8 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.245,
-          "Republican": 0.725
+          "Democrat": 0.255,
+          "Republican": 0.735
         }
       },
       "market_urls": {
@@ -1838,7 +1838,7 @@
     },
     {
       "state": "Louisiana",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Jamie Davis": 46.1,
         "Julia Letlow": 46.3
@@ -1861,7 +1861,7 @@
       "market_odds": {
         "polymarket": {
           "Democrat": 0.275,
-          "Republican": 0.725
+          "Republican": 0.72
         }
       },
       "market_urls": {
@@ -1999,7 +1999,7 @@
     },
     {
       "state": "Maine",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Troy Jackson": 50.1,
         "Susan Collins": 46.5
@@ -2162,7 +2162,7 @@
     },
     {
       "state": "Massachusetts",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Ed Markey": 55.0,
         "John Deaton": 29.0
@@ -2325,7 +2325,7 @@
     },
     {
       "state": "Michigan",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Abdul El-Sayed": 49.5,
         "Mike Rogers": 45.1
@@ -2488,7 +2488,7 @@
     },
     {
       "state": "Minnesota",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Peggy Flanagan": 48.9,
         "Michele Tafoya": 43.6
@@ -2658,7 +2658,7 @@
     },
     {
       "state": "Mississippi",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Cindy Hyde-Smith": 43.0,
         "Scott Colom": 39.9
@@ -2812,7 +2812,7 @@
     },
     {
       "state": "Montana",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Seth Bodnar": 31.6,
         "Kurt Alme": 40.8
@@ -2975,7 +2975,7 @@
     },
     {
       "state": "Nebraska",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Pete Ricketts": 47.8,
         "Dan Osborn": 45.8
@@ -3138,7 +3138,7 @@
     },
     {
       "state": "New Hampshire",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Chris Pappas": 50.5,
         "John E. Sununu": 42.9
@@ -3169,146 +3169,146 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.765,
-          "Republican": 0.235
+          "Democrat": 0.695,
+          "Republican": 0.22
         }
       },
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-new-hampshire-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.8709,
-        "median_margin": 5.84,
-        "margin_p10": -0.94,
-        "margin_p90": 12.7,
+        "dem_win_prob": 0.8532,
+        "median_margin": 5.38,
+        "margin_p10": -1.41,
+        "margin_p90": 12.24,
         "num_simulations": 50000,
         "margin_hist": [
           {
             "mid": -29.0,
-            "pct": 0.00042
+            "pct": 0.00044
           },
           {
             "mid": -27.0,
-            "pct": 8e-05
-          },
-          {
-            "mid": -25.0,
-            "pct": 0.00018
-          },
-          {
-            "mid": -23.0,
             "pct": 0.00014
           },
           {
+            "mid": -25.0,
+            "pct": 0.00014
+          },
+          {
+            "mid": -23.0,
+            "pct": 0.00018
+          },
+          {
             "mid": -21.0,
-            "pct": 0.0003
+            "pct": 0.00038
           },
           {
             "mid": -19.0,
-            "pct": 0.00056
+            "pct": 0.00064
           },
           {
             "mid": -17.0,
-            "pct": 0.00112
+            "pct": 0.00108
           },
           {
             "mid": -15.0,
-            "pct": 0.00112
+            "pct": 0.00136
           },
           {
             "mid": -13.0,
-            "pct": 0.00198
+            "pct": 0.0023
           },
           {
             "mid": -11.0,
-            "pct": 0.0033
+            "pct": 0.00368
           },
           {
             "mid": -9.0,
-            "pct": 0.00614
+            "pct": 0.00666
           },
           {
             "mid": -7.0,
-            "pct": 0.01046
+            "pct": 0.0123
           },
           {
             "mid": -5.0,
-            "pct": 0.01872
+            "pct": 0.02066
           },
           {
             "mid": -3.0,
-            "pct": 0.03028
+            "pct": 0.0345
           },
           {
             "mid": -1.0,
-            "pct": 0.05426
+            "pct": 0.06232
           },
           {
             "mid": 1.0,
-            "pct": 0.09158
+            "pct": 0.10092
           },
           {
             "mid": 3.0,
-            "pct": 0.1311
+            "pct": 0.14012
           },
           {
             "mid": 5.0,
-            "pct": 0.1604
+            "pct": 0.16036
           },
           {
             "mid": 7.0,
-            "pct": 0.158
+            "pct": 0.15468
           },
           {
             "mid": 9.0,
-            "pct": 0.1249
+            "pct": 0.11444
           },
           {
             "mid": 11.0,
-            "pct": 0.08302
+            "pct": 0.07562
           },
           {
             "mid": 13.0,
-            "pct": 0.05336
+            "pct": 0.04614
           },
           {
             "mid": 15.0,
-            "pct": 0.02782
+            "pct": 0.02528
           },
           {
             "mid": 17.0,
-            "pct": 0.0176
+            "pct": 0.0156
           },
           {
             "mid": 19.0,
-            "pct": 0.00946
+            "pct": 0.00788
           },
           {
             "mid": 21.0,
-            "pct": 0.00504
+            "pct": 0.00448
           },
           {
             "mid": 23.0,
-            "pct": 0.00324
+            "pct": 0.00284
           },
           {
             "mid": 25.0,
-            "pct": 0.00202
+            "pct": 0.00176
           },
           {
             "mid": 27.0,
-            "pct": 0.00116
+            "pct": 0.00108
           },
           {
             "mid": 29.0,
-            "pct": 0.00224
+            "pct": 0.00202
           }
         ]
       }
     },
     {
       "state": "New Mexico",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Ben Ray Luj\u00e1n": 54.9,
         "Larry Marker": 36.9
@@ -3462,7 +3462,7 @@
     },
     {
       "state": "North Carolina",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Roy Cooper": 52.7,
         "Michael Whatley": 42.3
@@ -3632,7 +3632,7 @@
     },
     {
       "state": "Ohio",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Jon Husted": 45.5,
         "Sherrod Brown": 48.1
@@ -3802,7 +3802,7 @@
     },
     {
       "state": "Oklahoma",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Kevin Hern": 49.0,
         "N'Kiyla Jasmine Thomas": 25.0
@@ -3963,7 +3963,7 @@
     },
     {
       "state": "Rhode Island",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Jack Reed": 59.3,
         "Raymond McKay": 30.7
@@ -4126,7 +4126,7 @@
     },
     {
       "state": "South Carolina",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Annie Andrews": 45.6,
         "Darline Graham": 46.4
@@ -4296,7 +4296,7 @@
     },
     {
       "state": "South Dakota",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Mike Rounds": 50.3,
         "Brian Bengs": 40.5
@@ -4466,7 +4466,7 @@
     },
     {
       "state": "Tennessee",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Bill Hagerty": 56.8,
         "Marquita Bradshaw": 36.8
@@ -4627,7 +4627,7 @@
     },
     {
       "state": "Texas",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "James Talarico": 49.1,
         "Ken Paxton": 46.0
@@ -4790,7 +4790,7 @@
     },
     {
       "state": "Virginia",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "candidates": {
         "Mark Warner": 51.3,
         "Bert Mizusawa": 32.5

@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "num_simulations": 50000,
-  "dem_control_prob": 0.6446,
-  "mean_dem_seats": 51.41,
-  "median_dem_seats": 52.0,
+  "dem_control_prob": 0.6413,
+  "mean_dem_seats": 51.39,
+  "median_dem_seats": 51.0,
   "seat_distribution": {
     "38": 9,
     "39": 13,
     "40": 17,
     "41": 36,
-    "42": 81,
-    "43": 143,
-    "44": 288,
-    "45": 637,
-    "46": 1156,
-    "47": 1895,
-    "48": 3110,
-    "49": 4434,
-    "50": 5951,
-    "51": 7134,
-    "52": 7320,
-    "53": 6582,
-    "54": 4843,
-    "55": 3066,
-    "56": 1682,
-    "57": 849,
-    "58": 403,
+    "42": 82,
+    "43": 145,
+    "44": 293,
+    "45": 651,
+    "46": 1189,
+    "47": 1942,
+    "48": 3125,
+    "49": 4454,
+    "50": 5979,
+    "51": 7118,
+    "52": 7265,
+    "53": 6561,
+    "54": 4814,
+    "55": 3044,
+    "56": 1665,
+    "57": 850,
+    "58": 400,
     "59": 200,
-    "60": 89,
+    "60": 87,
     "61": 38,
-    "62": 15,
+    "62": 14,
     "63": 4,
     "64": 4,
     "65": 1
@@ -151,14 +151,14 @@
       "margin": 8.2,
       "num_polls": 35,
       "dem_win_prob_polls": 0.9057,
-      "dem_win_prob_blended": 0.8705,
+      "dem_win_prob_blended": 0.853,
       "market_dem_prob": {
-        "polymarket": 0.765
+        "polymarket": 0.695
       },
-      "dem_win_prob_sim": 0.8709,
-      "median_margin": 5.84,
-      "margin_p10": -0.94,
-      "margin_p90": 12.7,
+      "dem_win_prob_sim": 0.8532,
+      "median_margin": 5.38,
+      "margin_p10": -1.41,
+      "margin_p90": 12.24,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-new-hampshire-senate-election-winner"
@@ -351,14 +351,14 @@
       "margin": -14.611,
       "num_polls": 7,
       "dem_win_prob_polls": 0.009,
-      "dem_win_prob_blended": 0.0592,
+      "dem_win_prob_blended": 0.058,
       "market_dem_prob": {
-        "polymarket": 0.21
+        "polymarket": 0.205
       },
-      "dem_win_prob_sim": 0.0601,
-      "median_margin": -8.61,
-      "margin_p10": -15.29,
-      "margin_p90": -1.8,
+      "dem_win_prob_sim": 0.059,
+      "median_margin": -8.68,
+      "margin_p10": -15.37,
+      "margin_p90": -1.88,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-arkansas-senate-election-winner"
@@ -521,14 +521,14 @@
       "margin": -16.757,
       "num_polls": 9,
       "dem_win_prob_polls": 0.0055,
-      "dem_win_prob_blended": 0.0213,
+      "dem_win_prob_blended": 0.0219,
       "market_dem_prob": {
-        "polymarket": 0.01
+        "polymarket": 0.015
       },
-      "dem_win_prob_sim": 0.0213,
-      "median_margin": -12.37,
-      "margin_p10": -19.03,
-      "margin_p90": -5.67,
+      "dem_win_prob_sim": 0.0218,
+      "median_margin": -12.26,
+      "margin_p10": -18.92,
+      "margin_p90": -5.56,
       "challenger_party": "I",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-idaho-senate-election-winner"
@@ -605,14 +605,14 @@
       "margin": 2.819,
       "num_polls": 25,
       "dem_win_prob_polls": 0.6279,
-      "dem_win_prob_blended": 0.5559,
+      "dem_win_prob_blended": 0.5546,
       "market_dem_prob": {
-        "polymarket": 0.34
+        "polymarket": 0.335
       },
-      "dem_win_prob_sim": 0.5559,
-      "median_margin": 0.69,
-      "margin_p10": -6.08,
-      "margin_p90": 7.43,
+      "dem_win_prob_sim": 0.5545,
+      "median_margin": 0.68,
+      "margin_p10": -6.09,
+      "margin_p90": 7.41,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-kansas-senate-election-winner"
@@ -1348,8 +1348,8 @@
   "label": "Where the race stands today \u2014 current polling averages blended with prediction-market odds. A work in progress from Policy y Peaches.",
   "fundamentals_weight_recent": 0.75,
   "fundamentals_blend_k": 3.0,
-  "dem_control_prob_with_vibes": 0.6446,
-  "mean_dem_seats_with_vibes": 51.41,
+  "dem_control_prob_with_vibes": 0.6413,
+  "mean_dem_seats_with_vibes": 51.39,
   "national_environment": {
     "national_swing": 11.248,
     "available": true,
