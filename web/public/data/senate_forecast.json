@@ -1,33 +1,33 @@
 {
   "as_of": "2026-12-18",
   "num_simulations": 50000,
-  "dem_control_prob": 0.6413,
-  "mean_dem_seats": 51.39,
-  "median_dem_seats": 51.0,
+  "dem_control_prob": 0.6441,
+  "mean_dem_seats": 51.41,
+  "median_dem_seats": 52.0,
   "seat_distribution": {
     "38": 9,
     "39": 13,
     "40": 17,
     "41": 36,
-    "42": 82,
-    "43": 145,
-    "44": 293,
-    "45": 651,
-    "46": 1189,
-    "47": 1942,
-    "48": 3125,
-    "49": 4454,
-    "50": 5979,
-    "51": 7118,
-    "52": 7265,
-    "53": 6561,
-    "54": 4814,
-    "55": 3044,
-    "56": 1665,
-    "57": 850,
-    "58": 400,
-    "59": 200,
-    "60": 87,
+    "42": 81,
+    "43": 140,
+    "44": 291,
+    "45": 638,
+    "46": 1144,
+    "47": 1903,
+    "48": 3108,
+    "49": 4451,
+    "50": 5964,
+    "51": 7157,
+    "52": 7320,
+    "53": 6592,
+    "54": 4817,
+    "55": 3051,
+    "56": 1677,
+    "57": 843,
+    "58": 402,
+    "59": 199,
+    "60": 86,
     "61": 38,
     "62": 14,
     "63": 4,
@@ -151,14 +151,14 @@
       "margin": 8.2,
       "num_polls": 35,
       "dem_win_prob_polls": 0.9057,
-      "dem_win_prob_blended": 0.853,
+      "dem_win_prob_blended": 0.8742,
       "market_dem_prob": {
-        "polymarket": 0.695
+        "polymarket": 0.78
       },
-      "dem_win_prob_sim": 0.8532,
-      "median_margin": 5.38,
-      "margin_p10": -1.41,
-      "margin_p90": 12.24,
+      "dem_win_prob_sim": 0.8744,
+      "median_margin": 5.95,
+      "margin_p10": -0.84,
+      "margin_p90": 12.81,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-new-hampshire-senate-election-winner"
@@ -309,14 +309,14 @@
       "margin": -15.591,
       "num_polls": 5,
       "dem_win_prob_polls": 0.0071,
-      "dem_win_prob_blended": 0.0491,
+      "dem_win_prob_blended": 0.0466,
       "market_dem_prob": {
-        "polymarket": 0.175
+        "polymarket": 0.165
       },
-      "dem_win_prob_sim": 0.0498,
-      "median_margin": -9.31,
-      "margin_p10": -16.05,
-      "margin_p90": -2.53,
+      "dem_win_prob_sim": 0.0475,
+      "median_margin": -9.49,
+      "margin_p10": -16.24,
+      "margin_p90": -2.72,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-alabama-senate-election-winner"
@@ -479,14 +479,14 @@
       "margin": -4.605,
       "num_polls": 12,
       "dem_win_prob_polls": 0.1286,
-      "dem_win_prob_blended": 0.1802,
+      "dem_win_prob_blended": 0.1827,
       "market_dem_prob": {
-        "polymarket": 0.335
+        "polymarket": 0.345
       },
-      "dem_win_prob_sim": 0.1812,
-      "median_margin": -4.59,
-      "margin_p10": -11.41,
-      "margin_p90": 2.17,
+      "dem_win_prob_sim": 0.1837,
+      "median_margin": -4.54,
+      "margin_p10": -11.36,
+      "margin_p90": 2.22,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-florida-senate-election-winner"
@@ -521,14 +521,14 @@
       "margin": -16.757,
       "num_polls": 9,
       "dem_win_prob_polls": 0.0055,
-      "dem_win_prob_blended": 0.0219,
+      "dem_win_prob_blended": 0.0213,
       "market_dem_prob": {
-        "polymarket": 0.015
+        "polymarket": 0.01
       },
-      "dem_win_prob_sim": 0.0218,
-      "median_margin": -12.26,
-      "margin_p10": -18.92,
-      "margin_p90": -5.56,
+      "dem_win_prob_sim": 0.0213,
+      "median_margin": -12.37,
+      "margin_p10": -19.03,
+      "margin_p90": -5.67,
       "challenger_party": "I",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-idaho-senate-election-winner"
@@ -605,14 +605,14 @@
       "margin": 2.819,
       "num_polls": 25,
       "dem_win_prob_polls": 0.6279,
-      "dem_win_prob_blended": 0.5546,
+      "dem_win_prob_blended": 0.5509,
       "market_dem_prob": {
-        "polymarket": 0.335
+        "polymarket": 0.32
       },
-      "dem_win_prob_sim": 0.5545,
-      "median_margin": 0.68,
-      "margin_p10": -6.09,
-      "margin_p90": 7.41,
+      "dem_win_prob_sim": 0.5512,
+      "median_margin": 0.63,
+      "margin_p10": -6.14,
+      "margin_p90": 7.37,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-kansas-senate-election-winner"
@@ -679,14 +679,14 @@
       "margin": -4.358,
       "num_polls": 4,
       "dem_win_prob_polls": 0.1377,
-      "dem_win_prob_blended": 0.1435,
+      "dem_win_prob_blended": 0.1423,
       "market_dem_prob": {
-        "polymarket": 0.275
+        "polymarket": 0.265
       },
-      "dem_win_prob_sim": 0.1456,
-      "median_margin": -5.44,
-      "margin_p10": -12.15,
-      "margin_p90": 1.36,
+      "dem_win_prob_sim": 0.1442,
+      "median_margin": -5.47,
+      "margin_p10": -12.18,
+      "margin_p90": 1.33,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-louisiana-senate-election-winner"
@@ -1073,14 +1073,14 @@
       "margin": -1.875,
       "num_polls": 9,
       "dem_win_prob_polls": 0.2629,
-      "dem_win_prob_blended": 0.2597,
+      "dem_win_prob_blended": 0.2584,
       "market_dem_prob": {
-        "polymarket": 0.25
+        "polymarket": 0.245
       },
-      "dem_win_prob_sim": 0.2595,
-      "median_margin": -3.19,
-      "margin_p10": -9.96,
-      "margin_p90": 3.56,
+      "dem_win_prob_sim": 0.2581,
+      "median_margin": -3.21,
+      "margin_p10": -9.98,
+      "margin_p90": 3.54,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-south-carolina-senate-election-winner"
@@ -1348,8 +1348,8 @@
   "label": "Where the race stands today \u2014 current polling averages blended with prediction-market odds. A work in progress from Policy y Peaches.",
   "fundamentals_weight_recent": 0.75,
   "fundamentals_blend_k": 3.0,
-  "dem_control_prob_with_vibes": 0.6413,
-  "mean_dem_seats_with_vibes": 51.39,
+  "dem_control_prob_with_vibes": 0.6441,
+  "mean_dem_seats_with_vibes": 51.41,
   "national_environment": {
     "national_swing": 11.248,
     "available": true,
