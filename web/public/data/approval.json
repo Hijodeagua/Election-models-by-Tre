@@ -1,6 +1,6 @@
 {
   "current": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "approve": 36.2,
     "disapprove": 61.1,
     "net_approval": -24.9,
@@ -15,21 +15,6 @@
     ]
   },
   "trend": [
-    {
-      "as_of": "2026-04-23",
-      "approve": 39.3,
-      "disapprove": 58.0,
-      "net_approval": -18.7,
-      "num_polls": 660,
-      "ci_approve": [
-        38.7,
-        40.2
-      ],
-      "ci_disapprove": [
-        56.9,
-        58.9
-      ]
-    },
     {
       "as_of": "2026-04-24",
       "approve": 39.4,
@@ -3629,16 +3614,31 @@
         60.3,
         61.9
       ]
+    },
+    {
+      "as_of": "2026-12-20",
+      "approve": 36.2,
+      "disapprove": 61.1,
+      "net_approval": -24.9,
+      "num_polls": 790,
+      "ci_approve": [
+        35.5,
+        36.8
+      ],
+      "ci_disapprove": [
+        60.3,
+        61.9
+      ]
     }
   ],
   "num_polls": 1868,
   "state_space": {
     "available": true,
     "model": "Jackman state-space: random-walk latent + additive house effects (Phase 3)",
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "current": {
       "approve": 36.7,
-      "approve_lo": 34.7,
+      "approve_lo": 34.6,
       "approve_hi": 38.7,
       "disapprove": 60.5,
       "disapprove_lo": 58.1,
