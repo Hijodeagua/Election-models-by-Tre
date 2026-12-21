@@ -33,139 +33,139 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.185,
-          "Republican": 0.825
+          "Democrat": 0.15,
+          "Republican": 0.835
         }
       },
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-alabama-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.0522,
-        "median_margin": -9.13,
-        "margin_p10": -15.87,
-        "margin_p90": -2.35,
+        "dem_win_prob": 0.0434,
+        "median_margin": -9.8,
+        "margin_p10": -16.54,
+        "margin_p90": -3.02,
         "num_simulations": 50000,
         "margin_hist": [
           {
             "mid": -29.0,
-            "pct": 0.00486
+            "pct": 0.00536
           },
           {
             "mid": -27.0,
-            "pct": 0.00244
+            "pct": 0.00322
           },
           {
             "mid": -25.0,
-            "pct": 0.00452
+            "pct": 0.00488
           },
           {
             "mid": -23.0,
-            "pct": 0.00652
+            "pct": 0.00874
           },
           {
             "mid": -21.0,
-            "pct": 0.01324
+            "pct": 0.01562
           },
           {
             "mid": -19.0,
-            "pct": 0.02348
+            "pct": 0.0287
           },
           {
             "mid": -17.0,
-            "pct": 0.04136
+            "pct": 0.04976
           },
           {
             "mid": -15.0,
-            "pct": 0.07314
+            "pct": 0.08418
           },
           {
             "mid": -13.0,
-            "pct": 0.10986
+            "pct": 0.1264
           },
           {
             "mid": -11.0,
-            "pct": 0.1502
+            "pct": 0.1558
           },
           {
             "mid": -9.0,
-            "pct": 0.16164
+            "pct": 0.16214
           },
           {
             "mid": -7.0,
-            "pct": 0.14638
+            "pct": 0.13278
           },
           {
             "mid": -5.0,
-            "pct": 0.1061
+            "pct": 0.09168
           },
           {
             "mid": -3.0,
-            "pct": 0.06596
+            "pct": 0.05518
           },
           {
             "mid": -1.0,
-            "pct": 0.03812
+            "pct": 0.03212
           },
           {
             "mid": 1.0,
-            "pct": 0.02208
+            "pct": 0.01802
           },
           {
             "mid": 3.0,
-            "pct": 0.01196
+            "pct": 0.00982
           },
           {
             "mid": 5.0,
-            "pct": 0.00702
+            "pct": 0.00584
           },
           {
             "mid": 7.0,
-            "pct": 0.00384
+            "pct": 0.00354
           },
           {
             "mid": 9.0,
-            "pct": 0.00266
+            "pct": 0.00214
           },
           {
             "mid": 11.0,
-            "pct": 0.00152
+            "pct": 0.00128
           },
           {
             "mid": 13.0,
-            "pct": 0.00102
+            "pct": 0.00094
           },
           {
             "mid": 15.0,
-            "pct": 0.00076
+            "pct": 0.00074
           },
           {
             "mid": 17.0,
-            "pct": 0.00044
+            "pct": 0.00026
           },
           {
             "mid": 19.0,
-            "pct": 0.00018
-          },
-          {
-            "mid": 21.0,
-            "pct": 0.0002
-          },
-          {
-            "mid": 23.0,
             "pct": 0.00016
           },
           {
+            "mid": 21.0,
+            "pct": 0.00022
+          },
+          {
+            "mid": 23.0,
+            "pct": 0.0002
+          },
+          {
             "mid": 25.0,
-            "pct": 0.00012
+            "pct": 6e-05
           },
           {
             "mid": 27.0,
-            "pct": 2e-05
+            "pct": 6e-05
           },
           {
             "mid": 29.0,
-            "pct": 0.0002
+            "pct": 0.00016
           }
         ]
       }
@@ -704,23 +704,23 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.37,
-          "Republican": 0.625
+          "Democrat": 0.375,
+          "Republican": 0.605
         }
       },
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-florida-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.1895,
-        "median_margin": -4.41,
-        "margin_p10": -11.23,
-        "margin_p90": 2.35,
+        "dem_win_prob": 0.1907,
+        "median_margin": -4.39,
+        "margin_p10": -11.21,
+        "margin_p90": 2.38,
         "num_simulations": 50000,
         "margin_hist": [
           {
             "mid": -29.0,
-            "pct": 0.002
+            "pct": 0.00198
           },
           {
             "mid": -27.0,
@@ -728,7 +728,7 @@
           },
           {
             "mid": -25.0,
-            "pct": 0.00158
+            "pct": 0.0016
           },
           {
             "mid": -23.0,
@@ -736,7 +736,7 @@
           },
           {
             "mid": -21.0,
-            "pct": 0.00312
+            "pct": 0.00302
           },
           {
             "mid": -19.0,
@@ -744,7 +744,7 @@
           },
           {
             "mid": -17.0,
-            "pct": 0.01026
+            "pct": 0.01008
           },
           {
             "mid": -15.0,
@@ -752,63 +752,63 @@
           },
           {
             "mid": -13.0,
-            "pct": 0.03482
+            "pct": 0.03458
           },
           {
             "mid": -11.0,
-            "pct": 0.05884
+            "pct": 0.0583
           },
           {
             "mid": -9.0,
-            "pct": 0.09512
+            "pct": 0.09464
           },
           {
             "mid": -7.0,
-            "pct": 0.13588
+            "pct": 0.13532
           },
           {
             "mid": -5.0,
-            "pct": 0.16442
+            "pct": 0.1643
           },
           {
             "mid": -3.0,
-            "pct": 0.15476
+            "pct": 0.15538
           },
           {
             "mid": -1.0,
-            "pct": 0.12152
+            "pct": 0.12194
           },
           {
             "mid": 1.0,
-            "pct": 0.07922
+            "pct": 0.07962
           },
           {
             "mid": 3.0,
-            "pct": 0.0473
+            "pct": 0.04762
           },
           {
             "mid": 5.0,
-            "pct": 0.02754
+            "pct": 0.02774
           },
           {
             "mid": 7.0,
-            "pct": 0.01492
+            "pct": 0.01502
           },
           {
             "mid": 9.0,
-            "pct": 0.00808
+            "pct": 0.00814
           },
           {
             "mid": 11.0,
-            "pct": 0.0047
+            "pct": 0.00472
           },
           {
             "mid": 13.0,
-            "pct": 0.00266
+            "pct": 0.00268
           },
           {
             "mid": 15.0,
-            "pct": 0.00176
+            "pct": 0.00182
           },
           {
             "mid": 17.0,
@@ -816,11 +816,11 @@
           },
           {
             "mid": 19.0,
-            "pct": 0.0009
+            "pct": 0.00088
           },
           {
             "mid": 21.0,
-            "pct": 0.00028
+            "pct": 0.0003
           },
           {
             "mid": 23.0,
@@ -1538,18 +1538,18 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.27,
-          "Republican": 0.725
+          "Democrat": 0.275,
+          "Republican": 0.685
         }
       },
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-kansas-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.5389,
-        "median_margin": 0.48,
-        "margin_p10": -6.29,
-        "margin_p90": 7.22,
+        "dem_win_prob": 0.5401,
+        "median_margin": 0.5,
+        "margin_p10": -6.27,
+        "margin_p90": 7.23,
         "num_simulations": 50000,
         "margin_hist": [
           {
@@ -1566,91 +1566,91 @@
           },
           {
             "mid": -23.0,
-            "pct": 0.00068
+            "pct": 0.00066
           },
           {
             "mid": -21.0,
-            "pct": 0.00094
+            "pct": 0.0009
           },
           {
             "mid": -19.0,
-            "pct": 0.00182
+            "pct": 0.0018
           },
           {
             "mid": -17.0,
-            "pct": 0.0024
+            "pct": 0.00246
           },
           {
             "mid": -15.0,
-            "pct": 0.00454
+            "pct": 0.00448
           },
           {
             "mid": -13.0,
-            "pct": 0.00782
+            "pct": 0.00784
           },
           {
             "mid": -11.0,
-            "pct": 0.01454
+            "pct": 0.01434
           },
           {
             "mid": -9.0,
-            "pct": 0.02714
+            "pct": 0.027
           },
           {
             "mid": -7.0,
-            "pct": 0.04604
+            "pct": 0.04614
           },
           {
             "mid": -5.0,
-            "pct": 0.07866
+            "pct": 0.07832
           },
           {
             "mid": -3.0,
-            "pct": 0.12042
+            "pct": 0.1202
           },
           {
             "mid": -1.0,
-            "pct": 0.15438
+            "pct": 0.15402
           },
           {
             "mid": 1.0,
-            "pct": 0.16392
+            "pct": 0.16398
           },
           {
             "mid": 3.0,
-            "pct": 0.13592
+            "pct": 0.13634
           },
           {
             "mid": 5.0,
-            "pct": 0.09916
+            "pct": 0.0992
           },
           {
             "mid": 7.0,
-            "pct": 0.05952
+            "pct": 0.05988
           },
           {
             "mid": 9.0,
-            "pct": 0.0337
+            "pct": 0.03384
           },
           {
             "mid": 11.0,
-            "pct": 0.01932
+            "pct": 0.01944
           },
           {
             "mid": 13.0,
-            "pct": 0.0113
+            "pct": 0.01136
           },
           {
             "mid": 15.0,
-            "pct": 0.00626
+            "pct": 0.00624
           },
           {
             "mid": 17.0,
-            "pct": 0.00356
+            "pct": 0.0036
           },
           {
             "mid": 19.0,
-            "pct": 0.00228
+            "pct": 0.00226
           },
           {
             "mid": 21.0,
@@ -1658,15 +1658,15 @@
           },
           {
             "mid": 23.0,
-            "pct": 0.00082
+            "pct": 0.00084
           },
           {
             "mid": 25.0,
-            "pct": 0.00058
+            "pct": 0.00056
           },
           {
             "mid": 27.0,
-            "pct": 0.00034
+            "pct": 0.00036
           },
           {
             "mid": 29.0,
@@ -1699,8 +1699,8 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.25,
-          "Republican": 0.725
+          "Democrat": 0.265,
+          "Republican": 0.71
         }
       },
       "market_urls": {
@@ -3167,134 +3167,141 @@
         "rep_effect": 0.0,
         "adjusted_dem_margin": 7.6
       },
-      "market_odds": {},
-      "market_urls": {},
+      "market_odds": {
+        "polymarket": {
+          "Democrat": 0.78,
+          "Republican": 0.215
+        }
+      },
+      "market_urls": {
+        "polymarket": "https://polymarket.com/event/2028-new-hampshire-senate-election-winner"
+      },
       "forecast": {
-        "dem_win_prob": 0.9051,
-        "median_margin": 6.98,
-        "margin_p10": 0.19,
-        "margin_p90": 13.84,
+        "dem_win_prob": 0.8744,
+        "median_margin": 5.95,
+        "margin_p10": -0.84,
+        "margin_p90": 12.81,
         "num_simulations": 50000,
         "margin_hist": [
           {
             "mid": -29.0,
-            "pct": 0.00036
+            "pct": 0.00042
           },
           {
             "mid": -27.0,
-            "pct": 0.0001
+            "pct": 8e-05
           },
           {
             "mid": -25.0,
-            "pct": 0.00016
+            "pct": 0.00018
           },
           {
             "mid": -23.0,
-            "pct": 0.00012
+            "pct": 0.00014
           },
           {
             "mid": -21.0,
-            "pct": 0.00024
+            "pct": 0.0003
           },
           {
             "mid": -19.0,
-            "pct": 0.00034
+            "pct": 0.00054
           },
           {
             "mid": -17.0,
-            "pct": 0.0009
+            "pct": 0.00112
           },
           {
             "mid": -15.0,
-            "pct": 0.00098
+            "pct": 0.00104
           },
           {
             "mid": -13.0,
-            "pct": 0.0015
+            "pct": 0.00196
           },
           {
             "mid": -11.0,
-            "pct": 0.00264
+            "pct": 0.00316
           },
           {
             "mid": -9.0,
-            "pct": 0.00398
+            "pct": 0.00592
           },
           {
             "mid": -7.0,
-            "pct": 0.00764
+            "pct": 0.0102
           },
           {
             "mid": -5.0,
-            "pct": 0.01362
+            "pct": 0.01788
           },
           {
             "mid": -3.0,
-            "pct": 0.02266
+            "pct": 0.02948
           },
           {
             "mid": -1.0,
-            "pct": 0.03966
+            "pct": 0.05314
           },
           {
             "mid": 1.0,
-            "pct": 0.0686
+            "pct": 0.08824
           },
           {
             "mid": 3.0,
-            "pct": 0.10796
+            "pct": 0.13024
           },
           {
             "mid": 5.0,
-            "pct": 0.1482
+            "pct": 0.15966
           },
           {
             "mid": 7.0,
-            "pct": 0.16238
+            "pct": 0.15888
           },
           {
             "mid": 9.0,
-            "pct": 0.1465
+            "pct": 0.12728
           },
           {
             "mid": 11.0,
-            "pct": 0.10714
+            "pct": 0.08458
           },
           {
             "mid": 13.0,
-            "pct": 0.0687
+            "pct": 0.05512
           },
           {
             "mid": 15.0,
-            "pct": 0.04084
+            "pct": 0.0285
           },
           {
             "mid": 17.0,
-            "pct": 0.02268
+            "pct": 0.01814
           },
           {
             "mid": 19.0,
-            "pct": 0.0141
+            "pct": 0.00958
           },
           {
             "mid": 21.0,
-            "pct": 0.00692
+            "pct": 0.0054
           },
           {
             "mid": 23.0,
-            "pct": 0.00408
+            "pct": 0.00328
           },
           {
             "mid": 25.0,
-            "pct": 0.00248
+            "pct": 0.0021
           },
           {
             "mid": 27.0,
-            "pct": 0.00162
+            "pct": 0.00116
           },
           {
             "mid": 29.0,
-            "pct": 0.0029
+            "pct": 0.00228
           }
         ]
       }
@@ -3817,7 +3824,7 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.175,
+          "Democrat": 0.17,
           "Republican": 0.825
         }
       },
@@ -4151,7 +4158,7 @@
       "market_odds": {
         "polymarket": {
           "Democrat": 0.255,
-          "Republican": 0.71
+          "Republican": 0.715
         }
       },
       "market_urls": {
@@ -4481,8 +4488,8 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.295,
-          "Republican": 0.705
+          "Democrat": 0.21,
+          "Republican": 0.775
         }
       },
       "market_urls": {
