@@ -6,14 +6,6 @@
       "available": true,
       "series": [
         {
-          "as_of": "2026-04-27",
-          "approve": 39.2,
-          "disapprove": 58.1,
-          "net": -18.9,
-          "lo": 38.5,
-          "hi": 40.1
-        },
-        {
           "as_of": "2026-04-28",
           "approve": 39.3,
           "disapprove": 58.2,
@@ -1932,6 +1924,14 @@
           "net": -24.9,
           "lo": 35.5,
           "hi": 36.8
+        },
+        {
+          "as_of": "2026-12-24",
+          "approve": 36.2,
+          "disapprove": 61.1,
+          "net": -24.9,
+          "lo": 35.5,
+          "hi": 36.8
         }
       ]
     },
@@ -1940,13 +1940,6 @@
       "description": "Unweighted 14-day trailing mean of VoteHub approval polls.",
       "available": true,
       "series": [
-        {
-          "as_of": "2026-04-27",
-          "approve": 39.85,
-          "disapprove": 57.35,
-          "net": -17.5,
-          "num_polls": 26
-        },
         {
           "as_of": "2026-04-28",
           "approve": 39.81,
