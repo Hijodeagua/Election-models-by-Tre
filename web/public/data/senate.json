@@ -2,7 +2,7 @@
   "races": [
     {
       "state": "Alabama",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Barry Moore": 51.0,
         "Everett Wess": 36.9
@@ -172,7 +172,7 @@
     },
     {
       "state": "Alaska",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Mary Peltola": 49.2,
         "Dan Sullivan": 47.5
@@ -203,7 +203,7 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.31,
+          "Democrat": 0.305,
           "Republican": 0.67
         }
       },
@@ -211,10 +211,10 @@
         "polymarket": "https://polymarket.com/event/2028-alaska-senate-election-winner"
       },
       "forecast": {
-        "dem_win_prob": 0.4389,
-        "median_margin": -0.75,
-        "margin_p10": -7.44,
-        "margin_p90": 5.95,
+        "dem_win_prob": 0.4378,
+        "median_margin": -0.77,
+        "margin_p10": -7.45,
+        "margin_p90": 5.94,
         "num_simulations": 50000,
         "margin_hist": [
           {
@@ -235,15 +235,15 @@
           },
           {
             "mid": -21.0,
-            "pct": 0.0014
+            "pct": 0.00142
           },
           {
             "mid": -19.0,
-            "pct": 0.00196
+            "pct": 0.00194
           },
           {
             "mid": -17.0,
-            "pct": 0.0039
+            "pct": 0.00394
           },
           {
             "mid": -15.0,
@@ -251,71 +251,71 @@
           },
           {
             "mid": -13.0,
-            "pct": 0.012
+            "pct": 0.01206
           },
           {
             "mid": -11.0,
-            "pct": 0.0193
+            "pct": 0.01938
           },
           {
             "mid": -9.0,
-            "pct": 0.03612
+            "pct": 0.03642
           },
           {
             "mid": -7.0,
-            "pct": 0.06594
+            "pct": 0.06622
           },
           {
             "mid": -5.0,
-            "pct": 0.10238
+            "pct": 0.10256
           },
           {
             "mid": -3.0,
-            "pct": 0.14352
+            "pct": 0.14346
           },
           {
             "mid": -1.0,
-            "pct": 0.16422
+            "pct": 0.1645
           },
           {
             "mid": 1.0,
-            "pct": 0.15216
+            "pct": 0.15184
           },
           {
             "mid": 3.0,
-            "pct": 0.11276
+            "pct": 0.11238
           },
           {
             "mid": 5.0,
-            "pct": 0.07522
+            "pct": 0.07518
           },
           {
             "mid": 7.0,
-            "pct": 0.04212
+            "pct": 0.04196
           },
           {
             "mid": 9.0,
-            "pct": 0.02244
+            "pct": 0.02238
           },
           {
             "mid": 11.0,
-            "pct": 0.014
+            "pct": 0.01386
           },
           {
             "mid": 13.0,
-            "pct": 0.00748
+            "pct": 0.00746
           },
           {
             "mid": 15.0,
-            "pct": 0.00486
+            "pct": 0.00484
           },
           {
             "mid": 17.0,
-            "pct": 0.00274
+            "pct": 0.00272
           },
           {
             "mid": 19.0,
-            "pct": 0.00166
+            "pct": 0.00168
           },
           {
             "mid": 21.0,
@@ -323,15 +323,15 @@
           },
           {
             "mid": 23.0,
-            "pct": 0.00072
+            "pct": 0.0007
           },
           {
             "mid": 25.0,
-            "pct": 0.00064
+            "pct": 0.00066
           },
           {
             "mid": 27.0,
-            "pct": 0.0003
+            "pct": 0.00028
           },
           {
             "mid": 29.0,
@@ -342,7 +342,7 @@
     },
     {
       "state": "Arkansas",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Tom Cotton": 52.5,
         "Hallie Shoffner": 39.6
@@ -512,7 +512,7 @@
     },
     {
       "state": "Colorado",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "John Hickenlooper": 57.3,
         "Mark Baisley": 36.9
@@ -673,7 +673,7 @@
     },
     {
       "state": "Florida",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Ashley Moody": 48.9,
         "Angie Nixon": 43.0
@@ -843,7 +843,7 @@
     },
     {
       "state": "Georgia",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Jon Ossoff": 52.1,
         "Mike Collins": 43.6
@@ -1006,7 +1006,7 @@
     },
     {
       "state": "Idaho",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Jim Risch": 49.8,
         "Todd Achilles": 35.4
@@ -1176,7 +1176,7 @@
     },
     {
       "state": "Illinois",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Juliana Stratton": 54.3,
         "Don Tracy": 41.8
@@ -1337,7 +1337,7 @@
     },
     {
       "state": "Iowa",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Josh Turek": 47.1,
         "Ashley Hinson": 46.8
@@ -1507,7 +1507,7 @@
     },
     {
       "state": "Kansas",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Adam Hamilton": 49.5,
         "Roger Marshall": 45.8
@@ -1677,7 +1677,7 @@
     },
     {
       "state": "Kentucky",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Andy Barr": 49.0,
         "Charles Booker": 40.0
@@ -1700,7 +1700,7 @@
       "market_odds": {
         "polymarket": {
           "Democrat": 0.245,
-          "Republican": 0.725
+          "Republican": 0.74
         }
       },
       "market_urls": {
@@ -1838,7 +1838,7 @@
     },
     {
       "state": "Louisiana",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Jamie Davis": 46.1,
         "Julia Letlow": 46.3
@@ -1999,7 +1999,7 @@
     },
     {
       "state": "Maine",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Troy Jackson": 50.1,
         "Susan Collins": 46.5
@@ -2162,7 +2162,7 @@
     },
     {
       "state": "Massachusetts",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Ed Markey": 55.0,
         "John Deaton": 29.0
@@ -2325,7 +2325,7 @@
     },
     {
       "state": "Michigan",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Abdul El-Sayed": 49.5,
         "Mike Rogers": 45.1
@@ -2488,7 +2488,7 @@
     },
     {
       "state": "Minnesota",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Peggy Flanagan": 48.9,
         "Michele Tafoya": 43.6
@@ -2658,7 +2658,7 @@
     },
     {
       "state": "Mississippi",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Cindy Hyde-Smith": 43.0,
         "Scott Colom": 39.9
@@ -2812,7 +2812,7 @@
     },
     {
       "state": "Montana",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Seth Bodnar": 31.6,
         "Kurt Alme": 40.8
@@ -2975,7 +2975,7 @@
     },
     {
       "state": "Nebraska",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Pete Ricketts": 47.8,
         "Dan Osborn": 45.8
@@ -3138,7 +3138,7 @@
     },
     {
       "state": "New Hampshire",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Chris Pappas": 50.5,
         "John E. Sununu": 42.9
@@ -3308,7 +3308,7 @@
     },
     {
       "state": "New Mexico",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Ben Ray Luj\u00e1n": 54.9,
         "Larry Marker": 36.9
@@ -3462,7 +3462,7 @@
     },
     {
       "state": "North Carolina",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Roy Cooper": 52.7,
         "Michael Whatley": 42.3
@@ -3632,7 +3632,7 @@
     },
     {
       "state": "Ohio",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Jon Husted": 45.5,
         "Sherrod Brown": 48.1
@@ -3802,7 +3802,7 @@
     },
     {
       "state": "Oklahoma",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Kevin Hern": 49.0,
         "N'Kiyla Jasmine Thomas": 25.0
@@ -3963,7 +3963,7 @@
     },
     {
       "state": "Rhode Island",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Jack Reed": 59.3,
         "Raymond McKay": 30.7
@@ -4126,7 +4126,7 @@
     },
     {
       "state": "South Carolina",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Annie Andrews": 45.6,
         "Darline Graham": 46.4
@@ -4296,7 +4296,7 @@
     },
     {
       "state": "South Dakota",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Mike Rounds": 50.3,
         "Brian Bengs": 40.5
@@ -4466,7 +4466,7 @@
     },
     {
       "state": "Tennessee",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Bill Hagerty": 56.8,
         "Marquita Bradshaw": 36.8
@@ -4488,8 +4488,8 @@
       },
       "market_odds": {
         "polymarket": {
-          "Democrat": 0.21,
-          "Republican": 0.775
+          "Democrat": 0.205,
+          "Republican": 0.79
         }
       },
       "market_urls": {
@@ -4627,7 +4627,7 @@
     },
     {
       "state": "Texas",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "James Talarico": 49.1,
         "Ken Paxton": 46.0
@@ -4790,7 +4790,7 @@
     },
     {
       "state": "Virginia",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "candidates": {
         "Mark Warner": 51.3,
         "Bert Mizusawa": 32.5
