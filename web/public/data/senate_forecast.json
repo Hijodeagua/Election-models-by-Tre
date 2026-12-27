@@ -1,33 +1,33 @@
 {
   "as_of": "2026-12-27",
   "num_simulations": 50000,
-  "dem_control_prob": 0.6422,
-  "mean_dem_seats": 51.4,
+  "dem_control_prob": 0.6379,
+  "mean_dem_seats": 51.37,
   "median_dem_seats": 51.0,
   "seat_distribution": {
     "38": 9,
-    "39": 13,
-    "40": 19,
+    "39": 15,
+    "40": 17,
     "41": 40,
-    "42": 79,
-    "43": 143,
-    "44": 311,
-    "45": 644,
-    "46": 1165,
-    "47": 1875,
-    "48": 3169,
-    "49": 4465,
-    "50": 5957,
-    "51": 7189,
-    "52": 7254,
-    "53": 6488,
-    "54": 4822,
-    "55": 3073,
-    "56": 1679,
-    "57": 851,
-    "58": 395,
-    "59": 209,
-    "60": 89,
+    "42": 80,
+    "43": 147,
+    "44": 315,
+    "45": 662,
+    "46": 1175,
+    "47": 1915,
+    "48": 3184,
+    "49": 4553,
+    "50": 5992,
+    "51": 7225,
+    "52": 7236,
+    "53": 6460,
+    "54": 4765,
+    "55": 3016,
+    "56": 1622,
+    "57": 832,
+    "58": 388,
+    "59": 204,
+    "60": 86,
     "61": 39,
     "62": 14,
     "63": 4,
@@ -151,14 +151,14 @@
       "margin": 8.2,
       "num_polls": 35,
       "dem_win_prob_polls": 0.9057,
-      "dem_win_prob_blended": 0.878,
+      "dem_win_prob_blended": 0.8755,
       "market_dem_prob": {
-        "polymarket": 0.795
+        "polymarket": 0.785
       },
-      "dem_win_prob_sim": 0.8779,
-      "median_margin": 6.06,
-      "margin_p10": -0.73,
-      "margin_p90": 12.92,
+      "dem_win_prob_sim": 0.8756,
+      "median_margin": 5.99,
+      "margin_p10": -0.8,
+      "margin_p90": 12.84,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-new-hampshire-senate-election-winner"
@@ -181,14 +181,14 @@
       "margin": 2.512,
       "num_polls": 57,
       "dem_win_prob_polls": 0.6038,
-      "dem_win_prob_blended": 0.5691,
+      "dem_win_prob_blended": 0.5666,
       "market_dem_prob": {
-        "polymarket": 0.465
+        "polymarket": 0.455
       },
-      "dem_win_prob_sim": 0.5715,
-      "median_margin": 0.86,
-      "margin_p10": -6.02,
-      "margin_p90": 7.59,
+      "dem_win_prob_sim": 0.5688,
+      "median_margin": 0.83,
+      "margin_p10": -6.05,
+      "margin_p90": 7.56,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-ohio-senate-election-winner"
@@ -309,14 +309,14 @@
       "margin": -15.591,
       "num_polls": 5,
       "dem_win_prob_polls": 0.0071,
-      "dem_win_prob_blended": 0.0529,
+      "dem_win_prob_blended": 0.0541,
       "market_dem_prob": {
-        "polymarket": 0.19
+        "polymarket": 0.195
       },
-      "dem_win_prob_sim": 0.0535,
-      "median_margin": -9.04,
-      "margin_p10": -15.79,
-      "margin_p90": -2.27,
+      "dem_win_prob_sim": 0.0546,
+      "median_margin": -8.96,
+      "margin_p10": -15.7,
+      "margin_p90": -2.18,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-alabama-senate-election-winner"
@@ -479,14 +479,14 @@
       "margin": -4.605,
       "num_polls": 12,
       "dem_win_prob_polls": 0.1286,
-      "dem_win_prob_blended": 0.1852,
+      "dem_win_prob_blended": 0.1827,
       "market_dem_prob": {
-        "polymarket": 0.355
+        "polymarket": 0.345
       },
-      "dem_win_prob_sim": 0.1861,
-      "median_margin": -4.49,
-      "margin_p10": -11.31,
-      "margin_p90": 2.28,
+      "dem_win_prob_sim": 0.1837,
+      "median_margin": -4.54,
+      "margin_p10": -11.36,
+      "margin_p90": 2.22,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-florida-senate-election-winner"
@@ -563,14 +563,14 @@
       "margin": 17.321,
       "num_polls": 4,
       "dem_win_prob_polls": 0.9915,
-      "dem_win_prob_blended": 0.9611,
+      "dem_win_prob_blended": 0.9599,
       "market_dem_prob": {
-        "polymarket": 0.87
+        "polymarket": 0.865
       },
-      "dem_win_prob_sim": 0.9617,
-      "median_margin": 10.12,
-      "margin_p10": 3.36,
-      "margin_p90": 16.87,
+      "dem_win_prob_sim": 0.9604,
+      "median_margin": 10.01,
+      "margin_p10": 3.24,
+      "margin_p90": 16.75,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-illinois-senate-election-winner"
@@ -605,14 +605,14 @@
       "margin": 2.819,
       "num_polls": 25,
       "dem_win_prob_polls": 0.6279,
-      "dem_win_prob_blended": 0.5396,
+      "dem_win_prob_blended": 0.5246,
       "market_dem_prob": {
-        "polymarket": 0.275
+        "polymarket": 0.215
       },
-      "dem_win_prob_sim": 0.5401,
-      "median_margin": 0.5,
-      "margin_p10": -6.27,
-      "margin_p90": 7.23,
+      "dem_win_prob_sim": 0.5254,
+      "median_margin": 0.31,
+      "margin_p10": -6.46,
+      "margin_p90": 7.05,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-kansas-senate-election-winner"
@@ -679,14 +679,14 @@
       "margin": -4.358,
       "num_polls": 4,
       "dem_win_prob_polls": 0.1377,
-      "dem_win_prob_blended": 0.1385,
+      "dem_win_prob_blended": 0.1285,
       "market_dem_prob": {
-        "polymarket": 0.235
+        "polymarket": 0.155
       },
-      "dem_win_prob_sim": 0.1402,
-      "median_margin": -5.57,
-      "margin_p10": -12.28,
-      "margin_p90": 1.23,
+      "dem_win_prob_sim": 0.1297,
+      "median_margin": -5.84,
+      "margin_p10": -12.55,
+      "margin_p90": 0.96,
       "challenger_party": "D",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-louisiana-senate-election-winner"
@@ -1115,14 +1115,14 @@
       "margin": -11.034,
       "num_polls": 15,
       "dem_win_prob_polls": 0.0218,
-      "dem_win_prob_blended": 0.0189,
+      "dem_win_prob_blended": 0.0501,
       "market_dem_prob": {
-        "polymarket": 0.01
+        "polymarket": 0.135
       },
-      "dem_win_prob_sim": 0.0196,
-      "median_margin": -12.83,
-      "margin_p10": -19.6,
-      "margin_p90": -6.06,
+      "dem_win_prob_sim": 0.0509,
+      "median_margin": -9.2,
+      "margin_p10": -15.98,
+      "margin_p90": -2.43,
       "challenger_party": "I",
       "market_urls": {
         "polymarket": "https://polymarket.com/event/2028-south-dakota-senate-election-winner"
@@ -1331,7 +1331,7 @@
   "market_control_dem_prob": {
     "polymarket": 1.0
   },
-  "mean_ind_seats": 0.3,
+  "mean_ind_seats": 0.33,
   "ind_races": [
     "Idaho",
     "Montana",
@@ -1348,8 +1348,8 @@
   "label": "Where the race stands today \u2014 current polling averages blended with prediction-market odds. A work in progress from Policy y Peaches.",
   "fundamentals_weight_recent": 0.75,
   "fundamentals_blend_k": 3.0,
-  "dem_control_prob_with_vibes": 0.6422,
-  "mean_dem_seats_with_vibes": 51.4,
+  "dem_control_prob_with_vibes": 0.6379,
+  "mean_dem_seats_with_vibes": 51.37,
   "national_environment": {
     "national_swing": 11.248,
     "available": true,
